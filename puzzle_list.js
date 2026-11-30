@@ -1,4 +1,5 @@
 window.puzzleList = [
+"YL6AVJUYTUTORIAL 3",
 "SFFJYUCWTUTORIAL 2",
 "25YQ9V9KTUTORIAL 1",
 "8WS687REUnnamed Vertical Symmetry Puzzle",
