@@ -1,4 +1,5 @@
 window.puzzleList = [
+"QQWFCB87Unnamed Puzzle",
 "973RQATFUnnamed Horizontal Symmetry Puzzle",
 "WTE3ERNHGLASS FACTORY 2/2",
 "JWSZW34TGLASS FACTORY 1",
