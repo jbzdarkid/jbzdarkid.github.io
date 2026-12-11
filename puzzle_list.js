@@ -1,7 +1,7 @@
 window.puzzleList = [
+"PE6GTVEKWihtness",
 "PKFK7YAMUnnamed Puzzle",
 "KFMPHA3DUnnamed Puzzle",
-"PE6GTVEKWihtness",
 "Z2EG9DXPUnnamed Pillar (V Symmetry) Puzzle",
 "SK2CTB2HUnnamed Puzzle",
 "CJLCH324Unnamed Puzzle",
