@@ -1,4 +1,5 @@
 window.puzzleList = [
+"8HYKCGWSThumbnail",
 "NHXVEVHRUnnamed Puzzle",
 "2YRXLUBDQuebra cabea tretezial",
 "FWV97AUNWihtness",
