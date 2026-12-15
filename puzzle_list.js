@@ -1,4 +1,5 @@
 window.puzzleList = [
+"TFAESHGC==Around the Bend==",
 "GPN32NRH==Around the Bend==",
 "9GE7ZY4AA",
 "8HYKCGWSThumbnail",
