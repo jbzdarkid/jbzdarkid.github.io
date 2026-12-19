@@ -1,4 +1,5 @@
 window.puzzleList = [
+"CHUBU8GEUnnamed Rotational Symmetry Puzzle",
 "TZ96DXKCUnnamed Horizontal Symmetry Puzzle",
 "GCKVAE6YUnnamed Puzzle",
 "2G5YSCTXUnnamed Puzzle",
