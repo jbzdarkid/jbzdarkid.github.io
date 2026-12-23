@@ -1,4 +1,5 @@
 window.puzzleList = [
+"QEMAULMHWood Panel 2 (invisible Dots)",
 "UKB7XZNQWood Panel 1",
 "J7UM372XSigma Normal puzzle?",
 "KP6XNZC7Unnamed Puzzle",
