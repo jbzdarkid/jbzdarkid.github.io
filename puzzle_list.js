@@ -1,4 +1,5 @@
 window.puzzleList = [
+"RGVT75CPUnnamed Puzzle",
 "QGBDP7QCUnnamed Puzzle",
 "ZSBDTPWHUnnamed Puzzle",
 "Z3ADLKQBUnnamed Puzzle",
