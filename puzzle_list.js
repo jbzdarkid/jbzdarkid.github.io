@@ -1,4 +1,5 @@
 window.puzzleList = [
+"JNV937WPStaircase",
 "UQARLAJPMinions",
 "PFUN45ML100% Wolf",
 "D3Z92GA2Haunted Puzzle Green Room 3",
