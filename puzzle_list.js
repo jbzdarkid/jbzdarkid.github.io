@@ -1,4 +1,5 @@
 window.puzzleList = [
+"NHWLUMRXHaunted Puzzle Poliymos",
 "3YAYDTWQHaunted Puzzle Eraser",
 "FSPEM9BVHaunted Puzzle Triangles",
 "VJV23985Haunted Puzzle 4 Colors",
