@@ -1,4 +1,5 @@
 window.puzzleList = [
+"A9YB3EUAUnnamed Puzzle",
 "E23YRHFHUnnamed Pillar (R Symmetry) Puzzle",
 "JNV937WPStaircase",
 "UQARLAJPMinions",
