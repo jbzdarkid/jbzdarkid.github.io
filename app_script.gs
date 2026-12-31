@@ -23,8 +23,18 @@ function onSubmit(e) {
     'method': 'post',
     'payload': payload,
     'headers': headers,
-    'muteHttpExceptions': true,
-}
-  var response = UrlFetchApp.fetch('https://api.github.com/repos/jbzdarkid/jbzdarkid.github.io/actions/workflows/67527847/dispatches', options);
-  console.info('Response', response.getResponseCode(), response.getContentText())
+    'timeoutSeconds': 5, // Successful executions take 2-3 seconds.
+  }
+
+  for (var attempt = 1;; attempt++) {
+    try {
+      var response = UrlFetchApp.fetch('https://api.github.com/repos/jbzdarkid/jbzdarkid.github.io/actions/workflows/67527847/dispatches', options)
+      console.info('Attempt', attempt, 'response', response.getResponseCode(), response.getContentText())
+      break // If we didn't throw, the request succeeded.
+    } catch (exc) {
+      Utilities.sleep(1000)
+      console.info('Attempt', attempt, 'exception', exc)
+      if (attempt == 3) throw exc
+    }
+  }
 }
