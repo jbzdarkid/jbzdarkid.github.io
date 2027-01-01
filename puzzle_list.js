@@ -1,4 +1,5 @@
 window.puzzleList = [
+"GQZSJDUVPink Tree 10",
 "6MSV2EDXPink Tree 10",
 "ZMB4FTZTPink Tree 9",
 "GCVFNAXVPink Tree 8",
